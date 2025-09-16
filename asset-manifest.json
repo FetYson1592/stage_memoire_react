@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/stage_memoire_react/static/css/main.967f1313.css",
+    "main.js": "/stage_memoire_react/static/js/main.bafa50aa.js",
+    "static/media/user.jpg": "/stage_memoire_react/static/media/user.f922ebab3eaf482393e8.jpg",
+    "static/media/remixicon.svg?t=1734404658139": "/stage_memoire_react/static/media/remixicon.df9902a6df13645438e1.svg",
+    "static/media/remixicon.eot?t=1734404658139": "/stage_memoire_react/static/media/remixicon.29066d810a74e994be27.eot",
+    "static/media/remixicon.ttf?t=1734404658139": "/stage_memoire_react/static/media/remixicon.868d1a768f4762dbcc3e.ttf",
+    "static/media/remixicon.woff?t=1734404658139": "/stage_memoire_react/static/media/remixicon.ce82bb240fef24f93f95.woff",
+    "static/media/bootstrap-icons.woff?": "/stage_memoire_react/static/media/bootstrap-icons.1295669cd4e305c97f2c.woff",
+    "static/media/remixicon.woff2?t=1734404658139": "/stage_memoire_react/static/media/remixicon.bb211d855a1864aa5b67.woff2",
+    "static/media/bootstrap-icons.woff2?": "/stage_memoire_react/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
+    "index.html": "/stage_memoire_react/index.html",
+    "main.967f1313.css.map": "/stage_memoire_react/static/css/main.967f1313.css.map",
+    "main.bafa50aa.js.map": "/stage_memoire_react/static/js/main.bafa50aa.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.967f1313.css",
+    "static/js/main.bafa50aa.js"
+  ]
+}
